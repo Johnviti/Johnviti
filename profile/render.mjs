@@ -173,17 +173,34 @@ const FONT5 = {
 
 async function avatarLevels(file, theme) {
   const img = sharp(path.join(ROOT, file));
-  const { width: iw, height: ih } = await img.metadata();
+  const { width: iw, height: ih, hasAlpha } = await img.metadata();
   const side = Math.round(Math.min(iw, ih) * 0.86);
-  const crop = { left: Math.round((iw - side) / 2), top: Math.round((ih - side) * 0.4), width: side, height: side };
-  const { data: px } = await img.extract(crop).resize(40, 40).greyscale().raw().toBuffer({ resolveWithObject: true });
-  // Máscara elíptica no rosto: tudo fora vira quadrado vazio (funciona com qualquer fundo).
-  const inside = (i) => { const x = (i % 40) - 19.5, y = ((i / 40) | 0) - 20.5; return (x / 18.5) ** 2 + (y / 19.5) ** 2 <= 1; };
-  const BRIGHT = 222; // paredes/céu muito claros viram vazio
-  const fg = [...px].filter((v, i) => inside(i) && v < BRIGHT).sort((a, b) => a - b);
+  const crop = { left: Math.round((iw - side) / 2), top: Math.round((ih - side) * (hasAlpha ? 0.2 : 0.4)), width: side, height: side };
+  const ext = img.extract(crop).resize(40, 40);
+  const { data: rgb } = await ext.clone().ensureAlpha().raw().toBuffer({ resolveWithObject: true });
+  const px = new Uint8Array(1600), keep = new Uint8Array(1600);
+  const inside = (i) => { const x = (i % 40) - 19.5, y = ((i / 40) | 0) - 20.5; return (x / 20) ** 2 + (y / 20.5) ** 2 <= 1; };
+  for (let i = 0; i < 1600; i++) {
+    const R = rgb[i * 4], G = rgb[i * 4 + 1], B = rgb[i * 4 + 2], A = rgb[i * 4 + 3];
+    const lum = 0.299 * R + 0.587 * G + 0.114 * B, sat = Math.max(R, G, B) - Math.min(R, G, B);
+    px[i] = lum;
+    // rosto = pele (saturada, quente) ou cabelo/barba (escuro); parede cinza e claridade saem
+    keep[i] = hasAlpha ? (A > 140 ? 1 : 0) : inside(i) && lum < 235 && ((sat > 24 && R >= G && G >= B - 6) || lum < 120) ? 1 : 0;
+  }
+  // limpeza: remove pixels isolados e preenche buracos de 1 pixel
+  for (let pass = 0; pass < 2; pass++) {
+    const next = keep.slice();
+    for (let i = 0; i < 1600; i++) {
+      const x = i % 40, y = (i / 40) | 0; let n = 0;
+      for (const [dx, dy] of [[1,0],[-1,0],[0,1],[0,-1],[1,1],[-1,-1],[1,-1],[-1,1]]) { const xx = x + dx, yy = y + dy; if (xx >= 0 && xx < 40 && yy >= 0 && yy < 40) n += keep[yy * 40 + xx]; }
+      if (keep[i] && n < 3) next[i] = 0; else if (!keep[i] && n >= 6 && inside(i)) next[i] = 1;
+    }
+    keep.set(next);
+  }
+  const fg = [...px].filter((v, i) => keep[i]).sort((a, b) => a - b);
   const lo = fg[Math.floor(fg.length * 0.04)] ?? 0, hi = fg[Math.floor(fg.length * 0.96)] ?? 255;
   return [...px].map((v, i) => {
-    if (!inside(i) || v >= BRIGHT) return 0;
+    if (!keep[i]) return 0;
     const n = Math.min(1, Math.max(0, (v - lo) / Math.max(1, hi - lo)));
     // claro: o escuro vira mais forte; escuro: o claro vira mais forte (sempre lê como rosto)
     return 1 + Math.round((theme === 'dark' ? n : 1 - n) * 5);
