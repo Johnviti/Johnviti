@@ -1,76 +1,30 @@
+<!-- Arquivo gerado por profile/render.mjs. Edite profile/config.json e rode "npm run build". -->
 <div align="center">
-  <img height="250" src="./space%20boy%20developer.svg" alt="Space Boy Developer" />
-</div> 
 
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3200&pause=900&color=cccccc&center=true&vCenter=true&width=620&lines=Ol%C3%A1,+eu+sou+o+John+Victor!;Programador+FullStack;Desenvolvedor+apaixonado+por+tecnologia;Entusiasta+de+IA" alt="Typing SVG" />
-  </a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/header-dark.svg"><img src="./profile/cards/header-light.svg" alt="JOHNVITI: Desenvolvedor Full Stack · Web, SaaS e IA, Maceió, Brasil" width="100%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg"><img src="./profile/cards/about-light.svg" alt="Sobre mim em formato de git log" width="100%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stack-dark.svg"><img src="./profile/cards/stack-light.svg" alt="Tecnologias que uso: JavaScript, TypeScript, React, Angular, Node.js, Laravel, PHP, Python, HTML5, CSS, Bootstrap, Git, GitHub, MySQL, PostgreSQL, Docker" width="100%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><img src="./profile/cards/stats-light.svg" alt="Estatísticas do GitHub: commits, PRs, issues, stars e repos" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><img src="./profile/cards/languages-light.svg" alt="Linguagens mais usadas nos meus repositórios" width="49%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><img src="./profile/cards/streak-light.svg" alt="Contribuições do último ano e maior sequência" width="100%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/projects-dark.svg"><img src="./profile/cards/projects-light.svg" alt="Projetos em destaque" width="100%"></picture>
+
+<a href="https://github.com/Johnviti/ia-video"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-1-dark.svg"><img src="./profile/cards/project-1-light.svg" alt="ia-video: Experimentos de geração e automação de vídeo com inteligência artificial." width="49%"></picture></a>
+<a href="https://github.com/Johnviti/Municipi"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-2-dark.svg"><img src="./profile/cards/project-2-light.svg" alt="Municipi: Aplicação web em TypeScript voltada para informações de municípios." width="49%"></picture></a>
+
+<a href="https://github.com/Johnviti/Scraping-Mercado-Livre"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-3-dark.svg"><img src="./profile/cards/project-3-light.svg" alt="Scraping-Mercado-Livre: Script de web scraping para coletar dados de produtos do Mercado Livre." width="49%"></picture></a>
+<a href="https://github.com/Johnviti/Johnviti-v2"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-4-dark.svg"><img src="./profile/cards/project-4-light.svg" alt="Johnviti-v2: Segunda versão do meu portfólio pessoal em JavaScript." width="49%"></picture></a>
+
+<a href="https://john-amorim-portfolio.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-1-dark.svg"><img src="./profile/cards/link-1-light.svg" alt="Portfólio" width="23%"></picture></a>
+<a href="https://www.linkedin.com/in/john-victor-648480225/"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-2-dark.svg"><img src="./profile/cards/link-2-light.svg" alt="LinkedIn" width="23%"></picture></a>
+<a href="https://www.instagram.com/victor.john1/"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-3-dark.svg"><img src="./profile/cards/link-3-light.svg" alt="Instagram" width="23%"></picture></a>
+<a href="https://github.com/Johnviti"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-4-dark.svg"><img src="./profile/cards/link-4-light.svg" alt="GitHub" width="23%"></picture></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/footer-dark.svg"><img src="./profile/cards/footer-light.svg" alt="git push origin main: Everything up-to-date" width="100%"></picture>
+
 </div>
-
-<br/>
-
-<table width="100%" border="0" cellspacing="0" cellpadding="0" frame="void" rules="none">
-  <tr>
-    <td valign="top" width="55%">
-      <h3>Sobre mim</h3>
-      <p><b>Desenvolvedor Full Stack</b> especializado no desenvolvimento de sistemas web, plataformas SaaS e soluções digitais escaláveis, com foco em performance, usabilidade e geração de valor para o negócio.</p>
-      <p>Atualmente no <b>Observatório da Indústria (FIEA)</b>.</p>
-    </td>
-    <td valign="top" width="45%">
-      <h3>Tecnologias</h3>
-      <div align="center">
-        <!-- JS, React, Angular, Node, HTML5, CSS3, Git, GitHub, VS Code, Android, Bootstrap -->
-        <img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" width="50">
-        <img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="50">
-        <img src="https://user-images.githubusercontent.com/74038190/212280823-79088828-a258-4a4d-8d6c-96315d5a07af.gif" width="50">
-        <img src="https://user-images.githubusercontent.com/74038190/212257460-738ff738-247f-4445-a718-cdd0ca76e2db.gif" width="50">
-        <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/29fd6286-4e7b-4d6c-818f-c4765d5e39a9" width="50">
-        <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/67f477ed-6624-42da-99f0-1a7b1a16eecb" width="50">
-        <img src="https://user-images.githubusercontent.com/74038190/212281775-b468df30-4edc-4bf8-a4ee-f52e1aaddc86.gif" width="50">
-        <img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="50">
-        <img src="https://user-images.githubusercontent.com/74038190/212257465-7ce8d493-cac5-494e-982a-5a9deb852c4b.gif" width="50">
-        <img src="https://user-images.githubusercontent.com/74038190/212281763-e6ecd7ef-c4aa-45b6-a97c-f33f6bb592bd.gif" width="50">
-        <img src="https://user-images.githubusercontent.com/74038190/212280805-9bcb336b-8c55-46a8-abf8-ff286ab55472.gif" width="50">
-      </div>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-### Contato & Portfólio
-
-<div>
-  <a href="https://john-amorim-portfolio.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Meu_Portfólio-000?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Portfólio" />
-  </a>
-  <a href="https://www.linkedin.com/in/john-victor-648480225/" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a> 
-  <a href="https://www.instagram.com/victor.john1/" target="_blank">
-    <img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="https://discord.com/channels/@me/942440242240167936" target="_blank">
-    <img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
-  </a>
-</div>
-
-<br/>
-
-### Estatísticas e Atividades
-
-<p align="left">
-  <img src="https://raw.githubusercontent.com/Johnviti/Johnviti/main/profile-summary-card-output/tokyonight/0-profile-details.svg" alt="profile details" width="100%" />
-  <!-- <img src="./WebDevelopment.svg" alt="Space Boy Developer" width="16%" /> -->
-</p>
-
-
-<p align="left">
-  <img src="https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif" alt="Space shooter contribution graph" width="100%" />
-</p>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="Bottom Line" width="100%" />
-</div>
-

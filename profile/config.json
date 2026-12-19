@@ -1,0 +1,67 @@
+{
+  "username": "Johnviti",
+  "name": "JOHNVITI",
+  "role": "Desenvolvedor Full Stack · Web, SaaS e IA",
+  "location": "Maceió, Brasil",
+  "avatar": "profile/avatar.jpg",
+  "about": [
+    { "msg": "feat: sistemas web e SaaS no Observatório da Indústria", "when": "hoje" },
+    { "msg": "learn: IA aplicada a sistemas e automações", "when": "esta semana" },
+    { "msg": "ship: projetos web com React, Angular e Node.js", "when": "mês passado" },
+    { "msg": "init: primeiros projetos em PHP, Laravel e JavaScript", "when": "2021" }
+  ],
+  "stack": [
+    { "label": "JavaScript", "icon": "siJavascript" },
+    { "label": "TypeScript", "icon": "siTypescript" },
+    { "label": "React", "icon": "siReact" },
+    { "label": "Angular", "icon": "siAngular" },
+    { "label": "Node.js", "icon": "siNodedotjs" },
+    { "label": "Laravel", "icon": "siLaravel" },
+    { "label": "PHP", "icon": "siPhp" },
+    { "label": "Python", "icon": "siPython" },
+    { "label": "HTML5", "icon": "siHtml5" },
+    { "label": "CSS", "icon": "siCss" },
+    { "label": "Bootstrap", "icon": "siBootstrap" },
+    { "label": "Git", "icon": "siGit" },
+    { "label": "GitHub", "icon": "siGithub" },
+    { "label": "MySQL", "icon": "siMysql" },
+    { "label": "PostgreSQL", "icon": "siPostgresql" },
+    { "label": "Docker", "icon": "siDocker" }
+  ],
+  "projects": [
+    {
+      "name": "ia-video",
+      "url": "https://github.com/Johnviti/ia-video",
+      "description": "Experimentos de geração e automação de vídeo com inteligência artificial.",
+      "language": "Python",
+      "tags": ["ia", "vídeo", "automação"]
+    },
+    {
+      "name": "Municipi",
+      "url": "https://github.com/Johnviti/Municipi",
+      "description": "Aplicação web em TypeScript voltada para informações de municípios.",
+      "language": "TypeScript",
+      "tags": ["web", "typescript"]
+    },
+    {
+      "name": "Scraping-Mercado-Livre",
+      "url": "https://github.com/Johnviti/Scraping-Mercado-Livre",
+      "description": "Script de web scraping para coletar dados de produtos do Mercado Livre.",
+      "language": "Python",
+      "tags": ["scraping", "dados"]
+    },
+    {
+      "name": "Johnviti-v2",
+      "url": "https://github.com/Johnviti/Johnviti-v2",
+      "description": "Segunda versão do meu portfólio pessoal em JavaScript.",
+      "language": "JavaScript",
+      "tags": ["portfólio", "frontend"]
+    }
+  ],
+  "links": [
+    { "label": "Portfólio", "url": "https://john-amorim-portfolio.vercel.app/", "icon": "portfolio" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/john-victor-648480225/", "icon": "linkedin" },
+    { "label": "Instagram", "url": "https://www.instagram.com/victor.john1/", "icon": "siInstagram" },
+    { "label": "GitHub", "url": "https://github.com/Johnviti", "icon": "siGithub" }
+  ]
+}
